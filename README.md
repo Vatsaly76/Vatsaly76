@@ -11,7 +11,7 @@
 - 💬 Ask me about: **DSA , SQL , AWS**
 - 📫 How to reach me: [shuklavatsaly@gmail.com](mailto:shuklavatsaly@gmail.com)
 - 👨‍💻 **[My Portfolio](https://vatsaly76.github.io/portfolio/)**
-- ⚡ Fun fact: **I treat Git like a time machine—and yes, I’ve traveled back to save myself.**
+
 <!--- 📄 **[My Resume]()** -->
 <h3 align="left">Connect with me:</h3>
 <div class="social-icons-wrapper">
