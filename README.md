@@ -6,7 +6,7 @@
 
 <h3 align="left">More About Me:</h3>
 
-- 🌱 I’m currently learning: **Backend, Docker, AWS, SQL**
+- 🌱 I’m currently learning: **Playwright, Backend, Docker, AWS, SQL**
 - 🔭 I’m currently working on: **My Personal Projects , DSA**
 - 💬 Ask me about: **DSA , SQL , AWS**
 - 📫 How to reach me: [shuklavatsaly@gmail.com](mailto:shuklavatsaly@gmail.com)
