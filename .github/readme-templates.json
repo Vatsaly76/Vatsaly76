@@ -2,14 +2,14 @@
   "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
   "version": 1,
   "template": "islet",
-  "readmeSha": "643079aaa558902c9f6fb65cb299d9408f03e96a",
+  "readmeSha": "9428554ad583328b4eb0564b53db0cae574d416f",
   "fields": {
     "name": "VATSALY SHUKLA",
     "headline": "♙ Building.....",
     "location": "India",
-    "intro": "",
+    "intro": "Hey! I'm Vatsaly, a Computer Science graduate passionate about building software and solving real-world problems. I enjoy exploring web development, software testing, and automation while continuously learning new technologies and improving my engineering skills.\n\nI believe in learning by building, experimenting, and understanding how things work under the hood.",
     "now": "",
-    "website": "",
+    "website": "https://vatsaly76.github.io/portfolio/",
     "email": "shuklavatsaly@gmail.com",
     "links": [
       {
@@ -29,6 +29,10 @@
       "aws-internship"
     ],
     "sponsorWall": false,
-    "templateData": {}
+    "templateData": {
+      "islet": {
+        "signoff": "Still shipping. Come back soon."
+      }
+    }
   }
 }

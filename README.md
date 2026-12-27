@@ -7,7 +7,11 @@
 
 <p align="center"><b>VATSALY SHUKLA</b><br>♙ Building.....</p>
 
-<p align="center"><a href="mailto:shuklavatsaly@gmail.com"><img src="./assets/links/email.svg" alt="shuklavatsaly@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/vatsaly-shukla-a07423257/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://leetcode.com/u/Vatsaly_learner/"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a></p>
+<p align="center"><a href="https://vatsaly76.github.io/portfolio/"><img src="./assets/links/website.svg" alt="vatsaly76.github.io" height="28"></a> <a href="mailto:shuklavatsaly@gmail.com"><img src="./assets/links/email.svg" alt="shuklavatsaly@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/vatsaly-shukla-a07423257/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://leetcode.com/u/Vatsaly_learner/"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a></p>
+
+Hey! I'm Vatsaly, a Computer Science graduate passionate about building software and solving real-world problems. I enjoy exploring web development, software testing, and automation while continuously learning new technologies and improving my engineering skills.
+
+I believe in learning by building, experimenting, and understanding how things work under the hood.
 
 #### Survey of the island
 
@@ -42,6 +46,6 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-end-dark.svg">
-  <img alt="A sailing boat leaving a small lighthouse island. Fair winds. Come back soon." src="./assets/islet-end-light.svg" width="100%">
+  <img alt="A sailing boat leaving a small lighthouse island. Still shipping. Come back soon." src="./assets/islet-end-light.svg" width="100%">
 </picture>
 </p>
