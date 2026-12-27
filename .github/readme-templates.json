@@ -1,0 +1,34 @@
+{
+  "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
+  "version": 1,
+  "template": "islet",
+  "readmeSha": "643079aaa558902c9f6fb65cb299d9408f03e96a",
+  "fields": {
+    "name": "VATSALY SHUKLA",
+    "headline": "♙ Building.....",
+    "location": "India",
+    "intro": "",
+    "now": "",
+    "website": "",
+    "email": "shuklavatsaly@gmail.com",
+    "links": [
+      {
+        "id": "linkedin",
+        "value": "https://www.linkedin.com/in/vatsaly-shukla-a07423257/"
+      },
+      {
+        "id": "leetcode",
+        "value": "https://leetcode.com/u/Vatsaly_learner/"
+      }
+    ],
+    "sponsorBadge": true,
+    "featured": [
+      "chatgpt",
+      "text-to-image",
+      "CoEdit",
+      "aws-internship"
+    ],
+    "sponsorWall": false,
+    "templateData": {}
+  }
+}

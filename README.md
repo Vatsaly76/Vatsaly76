@@ -1,62 +1,47 @@
-<h1 align="center">Hi 👋, I'm VATSALY SHUKLA!</h1>
-
-<h3 align="center">Passionate about coding, learning, and building cool things.<br>
- Exploring Docker, AWS, Backend, and DSA one commit at a time.<br>
-📚 Currently solving problems-JavaScript</h3>
-
-<h3 align="left">More About Me:</h3>
-
-- 🌱 I’m currently learning: **Playwright, Backend, Docker, AWS, SQL**
-- 🔭 I’m currently working on: **My Personal Projects , DSA**
-- 💬 Ask me about: **DSA , SQL , AWS**
-- 📫 How to reach me: [shuklavatsaly@gmail.com](mailto:shuklavatsaly@gmail.com)
-- 👨‍💻 **[My Portfolio](https://vatsaly76.github.io/portfolio/)**
-
-<!--- 📄 **[My Resume]()** -->
-<h3 align="left">Connect with me:</h3>
-<div class="social-icons-wrapper">
-<p style="text-align: left; display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">
-  <a href="https://linkedin.com/in/vatsaly-shukla-a07423257" target="_blank" rel="noreferrer noopener" title="LinkedIn" class="social-icon-link">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="35" width="35" style="vertical-align: middle;"/>
-  </a>
-  <a href="https://leetcode.com/Vatsaly_learner" target="_blank" rel="noreferrer noopener" title="LeetCode" class="social-icon-link">
-    <img src="https://cdn.simpleicons.org/leetcode" alt="LeetCode" height="35" width="35" style="vertical-align: middle;"/>
-  </a>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-hero-dark.svg">
+  <img alt="An isometric island for VATSALY SHUKLA, made of 365 tiles, one per day of the last year: 264 contributions on 109 active days. The summit is the best day, 12 on 23 May 2026. Buildings stand for chatgpt, text-to-image, CoEdit, aws-internship." src="./assets/islet-hero-light.svg" width="100%">
+</picture>
 </p>
-</div>
 
-<div class="skills-section">
-<h3 align="left">Languages and Tools:</h3>
-<p style="text-align: left; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
-  <img src="https://skillicons.dev/icons?i=python" alt="Python" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=sass" alt="Sass" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=tailwindcss" alt="Tailwind CSS" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=react" alt="React" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=express" alt="Express" height="45" style="vertical-align: middle; margin: 5px;" />
- <img src="https://skillicons.dev/icons?i=npm" alt="npm" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" height="45" style="vertical-align: middle; margin: 5px;" />
- <img src="https://skillicons.dev/icons?i=docker" alt="Docker" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=git" alt="Git" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=postman" alt="Postman" height="45" style="vertical-align: middle; margin: 5px;" />
-  <img src="https://skillicons.dev/icons?i=markdown" alt="Markdown" height="45" style="vertical-align: middle; margin: 5px;" />
-</p>
-</div>
+<p align="center"><b>VATSALY SHUKLA</b><br>♙ Building.....</p>
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=Vatsaly76&show_icons=true&locale=en&theme=flag-india&count_private=true&hide_border=true" alt="Vatsaly76's GitHub Stats" /></p>
+<p align="center"><a href="mailto:shuklavatsaly@gmail.com"><img src="./assets/links/email.svg" alt="shuklavatsaly@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/vatsaly-shukla-a07423257/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://leetcode.com/u/Vatsaly_learner/"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a></p>
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=Vatsaly76&locale=en&theme=flag-india&layout=compact&hide_border=true" alt="Top Languages" /></p>
-
-<p align="center"><img src="https://streak-stats.demolab.com/?user=Vatsaly76&theme=flag-india&hide_border=true" alt="GitHub Streak Stats" /></p>
-
----
+#### Survey of the island
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vatsaly76&label=Profile%20views&color=brightgreen&style=flat" alt="Profile Views" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-panel-dark.svg">
+  <img alt="Contributions by month: JAN 33, FEB 43, MAR 24, APR 46, MAY 51, JUN 27, JUL 1, AUG 25, SEP 0, OCT 0, NOV 1, DEC 13. Languages: JavaScript 65%, HTML 16%, CSS 15%, EJS 2%, Jupyter Notebook 1%." src="./assets/islet-panel-light.svg" width="100%">
+</picture>
+</p>
+
+#### Landmarks
+
+- **[chatgpt](https://github.com/Vatsaly76/chatgpt)**  
+  <sub>JavaScript</sub>
+- **[text-to-image](https://github.com/Vatsaly76/text-to-image)** · A sleek web app that converts text prompts into stunning AI-generated images using Stable Diffusion and Gradio. Fast, responsive, and easy to deploy.  
+  <sub>Jupyter Notebook · ★ 2</sub>
+- **[CoEdit](https://github.com/Vatsaly76/CoEdit)**  
+  <sub>JavaScript · ★ 2</sub>
+- **[aws-internship](https://github.com/Vatsaly76/aws-internship)** · ☁️ Hands-on AWS internship projects including EC2, AMI, EBS, SNS, and more — documented with step-by-step screenshots and learning notes.  
+  <sub>★ 2</sub>
+
+<details>
+<summary><sub>How to read this</sub></summary>
+
+- **One tile is one day** of the last year, and its height is that day’s contributions. The busiest days are placed at the peaks and quiet days at the beach, so the island is sorted by activity, not by date.
+- The flag marks the best day. Buildings are featured projects, with roofs in the colour of their main language.
+
+<sub>Artwork: original animated SVG, generated by README Templates · template: Islet. Motion stops if your system asks for reduced motion.</sub>
+
+</details>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-end-dark.svg">
+  <img alt="A sailing boat leaving a small lighthouse island. Fair winds. Come back soon." src="./assets/islet-end-light.svg" width="100%">
+</picture>
 </p>
