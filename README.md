@@ -5,6 +5,7 @@
 </picture>
 </p>
 
+
 <p align="center"><b>VATSALY SHUKLA</b>
 
 <p align="center"><a href="https://vatsaly76.github.io/portfolio/"><img src="./assets/links/website.svg" alt="vatsaly76.github.io" height="28"></a> <a href="mailto:shuklavatsaly@gmail.com"><img src="./assets/links/email.svg" alt="shuklavatsaly@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/vatsaly-shukla-a07423257/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://leetcode.com/u/Vatsaly_learner/"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a></p>
@@ -149,6 +150,16 @@ I believe in learning by building, experimenting, and understanding how things w
 <p align="center">
   <sub><b>AI &amp; GenAI:</b> RAG · LLM Integration · Prompt Engineering · Pinecone · OpenRouter</sub><br>
   <sub><b>Backend &amp; QA:</b> REST APIs · E2E &amp; Exploratory Testing · Planka</sub>
+</p>
+
+#### Captain's log
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=Vatsaly76&theme=react">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=Vatsaly76&theme=github">
+    <img src="https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=Vatsaly76&theme=github" alt="GitHub Streak" />
+  </picture>
 </p>
 
 
