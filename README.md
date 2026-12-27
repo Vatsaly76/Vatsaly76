@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>VATSALY SHUKLA</b><br>♙ Building.....</p>
+<p align="center"><b>VATSALY SHUKLA</b>
 
 <p align="center"><a href="https://vatsaly76.github.io/portfolio/"><img src="./assets/links/website.svg" alt="vatsaly76.github.io" height="28"></a> <a href="mailto:shuklavatsaly@gmail.com"><img src="./assets/links/email.svg" alt="shuklavatsaly@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/vatsaly-shukla-a07423257/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://leetcode.com/u/Vatsaly_learner/"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a></p>
 
@@ -22,16 +22,137 @@ I believe in learning by building, experimenting, and understanding how things w
 </picture>
 </p>
 
-#### Landmarks
+#### Tools of the trade
 
-- **[chatgpt](https://github.com/Vatsaly76/chatgpt)**  
-  <sub>JavaScript</sub>
-- **[text-to-image](https://github.com/Vatsaly76/text-to-image)** · A sleek web app that converts text prompts into stunning AI-generated images using Stable Diffusion and Gradio. Fast, responsive, and easy to deploy.  
-  <sub>Jupyter Notebook · ★ 2</sub>
-- **[CoEdit](https://github.com/Vatsaly76/CoEdit)**  
-  <sub>JavaScript · ★ 2</sub>
-- **[aws-internship](https://github.com/Vatsaly76/aws-internship)** · ☁️ Hands-on AWS internship projects including EC2, AMI, EBS, SNS, and more — documented with step-by-step screenshots and learning notes.  
-  <sub>★ 2</sub>
+<p align="center">
+  <!-- Row 1: Languages & Frontend -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/js?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/js?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/js?variant=light" width="40" height="40" alt="JavaScript" title="JavaScript">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/typescript?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/typescript?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/typescript?variant=light" width="40" height="40" alt="TypeScript" title="TypeScript">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/python?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/python?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/python?variant=light" width="40" height="40" alt="Python" title="Python">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/c++?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/c++?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/c++?variant=light" width="40" height="40" alt="C++" title="C++">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/html5?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/html5?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/html5?variant=light" width="40" height="40" alt="HTML5" title="HTML5">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/css3?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/css3?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/css3?variant=light" width="40" height="40" alt="CSS3" title="CSS3">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/react?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/react?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/react?variant=light" width="40" height="40" alt="React" title="React">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/vitejs?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/vitejs?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/vitejs?variant=light" width="40" height="40" alt="Vite" title="Vite">
+  </picture>
+</p>
+
+<p align="center">
+  <!-- Row 2: Backend, Databases, Testing & AI -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/nodejs2?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/nodejs2?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/nodejs2?variant=light" width="40" height="40" alt="Node.js" title="Node.js">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/expressjs?variant=light">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/expressjs?variant=dark">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/expressjs?variant=dark" width="40" height="40" alt="Express.js" title="Express.js">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/socketio?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/socketio?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/socketio?variant=light" width="40" height="40" alt="Socket.io" title="Socket.io">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/mongodb?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/mongodb?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/mongodb?variant=light" width="40" height="40" alt="MongoDB" title="MongoDB">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/mysql?variant=light">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/mysql?variant=dark">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/mysql?variant=dark" width="40" height="40" alt="MySQL" title="MySQL">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/playwright?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/playwright?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/playwright?variant=light" width="40" height="40" alt="Playwright" title="Playwright">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/gemini?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/gemini?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/gemini?variant=light" width="40" height="40" alt="Gemini API" title="Gemini API">
+  </picture>
+</p>
+
+<p align="center">
+  <!-- Row 3: Cloud, Deployment & Tools -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/aws?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/aws?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/aws?variant=light" width="40" height="40" alt="AWS" title="AWS">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/vercel?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/vercel?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/vercel?variant=light" width="40" height="40" alt="Vercel" title="Vercel">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/netlify?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/netlify?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/netlify?variant=light" width="40" height="40" alt="Netlify" title="Netlify">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/git?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/git?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/git?variant=light" width="40" height="40" alt="Git" title="Git">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/github?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/github?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/github?variant=light" width="40" height="40" alt="GitHub" title="GitHub">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/vscode?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/vscode?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/vscode?variant=light" width="40" height="40" alt="VS Code" title="VS Code">
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/api/readme/icon/postman?variant=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/api/readme/icon/postman?variant=light">
+    <img src="https://www.tech-stack-icons.com/api/readme/icon/postman?variant=light" width="40" height="40" alt="Postman" title="Postman">
+  </picture>
+</p>
+
+<p align="center">
+  <sub><b>AI &amp; GenAI:</b> RAG · LLM Integration · Prompt Engineering · Pinecone · OpenRouter</sub><br>
+  <sub><b>Backend &amp; QA:</b> REST APIs · E2E &amp; Exploratory Testing · Planka</sub>
+</p>
+
+
+
 
 <details>
 <summary><sub>How to read this</sub></summary>
